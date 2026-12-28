@@ -11,4 +11,8 @@
 * certificates/ - сертификаты
 * docs/ - страница GitHub Page
 
-Лабораторная работа выполнена.
+Лабораторная работа выполнена.'
+
+## Пройденные курсы
+- [Основы Git](certificates/course-1.pdf)
+- [Система контроля версий. Git/Gitlab](certificates/course-2.pdf)
