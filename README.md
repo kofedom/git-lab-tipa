@@ -5,7 +5,9 @@
 Статус: основной
 
 ## Содержание
-- informatics/ - работы по информатике
-- programming/ - работы по программированию
-- certificates/ - сертификаты
-- docs/ - страница GitHub Page
+
+* informatics/ - работы по информатике
+* programming/ - работы по программированию
+* certificates/ - сертификаты
+* docs/ - страница GitHub Page
+
